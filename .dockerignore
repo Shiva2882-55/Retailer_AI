@@ -1,0 +1,42 @@
+﻿# Git and local env
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv_local/
+.venv_old_broken/
+
+# Build and tooling
+build/
+dist/
+*.egg-info/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data outputs
+*.db
+*.sqlite
+*.sqlite3
+artifacts/
+output/
+chroma_db/

@@ -1,0 +1,44 @@
+﻿# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.venv_local/
+.venv_old_broken/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local databases and caches
+*.db
+*.sqlite
+*.sqlite3
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
